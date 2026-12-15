@@ -1,0 +1,86 @@
+{
+    "table": "C",
+    "no": "242/C/NBP/2026",
+    "tradingDate": "2026-12-11",
+    "effectiveDate": "2026-12-14",
+    "rates": [
+        {
+            "currency": "dolar amerykański",
+            "code": "USD",
+            "bid": 4.1004,
+            "ask": 4.1832
+        },
+        {
+            "currency": "dolar australijski",
+            "code": "AUD",
+            "bid": 2.6685,
+            "ask": 2.7225
+        },
+        {
+            "currency": "dolar kanadyjski",
+            "code": "CAD",
+            "bid": 2.8506,
+            "ask": 2.9082
+        },
+        {
+            "currency": "euro",
+            "code": "EUR",
+            "bid": 4.4229,
+            "ask": 4.5123
+        },
+        {
+            "currency": "forint (Węgry)",
+            "code": "HUF",
+            "bid": 0.01202,
+            "ask": 0.012262
+        },
+        {
+            "currency": "frank szwajcarski",
+            "code": "CHF",
+            "bid": 4.7586,
+            "ask": 4.8548
+        },
+        {
+            "currency": "funt szterling",
+            "code": "GBP",
+            "bid": 5.2982,
+            "ask": 5.4052
+        },
+        {
+            "currency": "jen (Japonia)",
+            "code": "JPY",
+            "bid": 0.025434,
+            "ask": 0.025948
+        },
+        {
+            "currency": "korona czeska",
+            "code": "CZK",
+            "bid": 0.1807,
+            "ask": 0.1843
+        },
+        {
+            "currency": "korona duńska",
+            "code": "DKK",
+            "bid": 0.5917,
+            "ask": 0.6037
+        },
+        {
+            "currency": "korona norweska",
+            "code": "NOK",
+            "bid": 0.4108,
+            "ask": 0.4192
+        },
+        {
+            "currency": "korona szwedzka",
+            "code": "SEK",
+            "bid": 0.392,
+            "ask": 0.4
+        },
+        {
+            "currency": "SDR (MFW)",
+            "code": "XDR",
+            "bid": 5.45,
+            "ask": 5.5602
+        }
+    ]
+}
