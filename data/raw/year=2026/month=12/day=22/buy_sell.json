@@ -1,86 +1,86 @@
 {
     "table": "C",
-    "no": "247/C/NBP/2026",
-    "tradingDate": "2026-12-18",
-    "effectiveDate": "2026-12-21",
+    "no": "248/C/NBP/2026",
+    "tradingDate": "2026-12-21",
+    "effectiveDate": "2026-12-22",
     "rates": [
         {
             "currency": "dolar amerykański",
             "code": "USD",
-            "bid": 4.1123,
-            "ask": 4.1953
+            "bid": 4.092,
+            "ask": 4.1746
         },
         {
             "currency": "dolar australijski",
             "code": "AUD",
-            "bid": 2.6553,
-            "ask": 2.7089
+            "bid": 2.6542,
+            "ask": 2.7078
         },
         {
             "currency": "dolar kanadyjski",
             "code": "CAD",
-            "bid": 2.8471,
-            "ask": 2.9047
+            "bid": 2.8414,
+            "ask": 2.8988
         },
         {
             "currency": "euro",
             "code": "EUR",
-            "bid": 4.3905,
-            "ask": 4.4791
+            "bid": 4.3849,
+            "ask": 4.4735
         },
         {
             "currency": "forint (Węgry)",
             "code": "HUF",
-            "bid": 0.012001,
-            "ask": 0.012243
+            "bid": 0.012,
+            "ask": 0.012242
         },
         {
             "currency": "frank szwajcarski",
             "code": "CHF",
-            "bid": 4.7282,
-            "ask": 4.8238
+            "bid": 4.7307,
+            "ask": 4.8263
         },
         {
             "currency": "funt szterling",
             "code": "GBP",
-            "bid": 5.2523,
-            "ask": 5.3585
+            "bid": 5.2373,
+            "ask": 5.3431
         },
         {
             "currency": "jen (Japonia)",
             "code": "JPY",
-            "bid": 0.02543,
-            "ask": 0.025944
+            "bid": 0.025303,
+            "ask": 0.025815
         },
         {
             "currency": "korona czeska",
             "code": "CZK",
-            "bid": 0.1792,
-            "ask": 0.1828
+            "bid": 0.179,
+            "ask": 0.1826
         },
         {
             "currency": "korona duńska",
             "code": "DKK",
-            "bid": 0.5873,
-            "ask": 0.5991
+            "bid": 0.5866,
+            "ask": 0.5984
         },
         {
             "currency": "korona norweska",
             "code": "NOK",
-            "bid": 0.4108,
-            "ask": 0.4192
+            "bid": 0.4113,
+            "ask": 0.4197
         },
         {
             "currency": "korona szwedzka",
             "code": "SEK",
-            "bid": 0.3897,
-            "ask": 0.3975
+            "bid": 0.3898,
+            "ask": 0.3976
         },
         {
             "currency": "SDR (MFW)",
             "code": "XDR",
-            "bid": 5.443,
-            "ask": 5.553
+            "bid": 5.4451,
+            "ask": 5.5551
         }
     ]
 }

@@ -1,62 +1,62 @@
 {
     "table": "A",
-    "no": "247/A/NBP/2026",
-    "effectiveDate": "2026-12-21",
+    "no": "248/A/NBP/2026",
+    "effectiveDate": "2026-12-22",
     "rates": [
         {
             "currency": "bat (Tajlandia)",
             "code": "THB",
-            "mid": 0.1211
+            "mid": 0.1213
         },
         {
             "currency": "dolar amerykański",
             "code": "USD",
-            "mid": 4.142
+            "mid": 4.1351
         },
         {
             "currency": "dolar australijski",
             "code": "AUD",
-            "mid": 2.685
+            "mid": 2.6879
         },
         {
             "currency": "dolar Hongkongu",
             "code": "HKD",
-            "mid": 0.5289
+            "mid": 0.5279
         },
         {
             "currency": "dolar kanadyjski",
             "code": "CAD",
-            "mid": 2.8723
+            "mid": 2.8795
         },
         {
             "currency": "dolar nowozelandzki",
             "code": "NZD",
-            "mid": 2.2194
+            "mid": 2.2246
         },
         {
             "currency": "dolar singapurski",
             "code": "SGD",
-            "mid": 3.1812
+            "mid": 3.1805
         },
         {
             "currency": "euro",
             "code": "EUR",
-            "mid": 4.429
+            "mid": 4.4316
         },
         {
             "currency": "forint (Węgry)",
             "code": "HUF",
-            "mid": 0.012099
+            "mid": 0.012125
         },
         {
             "currency": "frank szwajcarski",
             "code": "CHF",
-            "mid": 4.7695
+            "mid": 4.7821
         },
         {
             "currency": "funt szterling",
             "code": "GBP",
-            "mid": 5.2912
+            "mid": 5.2874
         },
         {
             "currency": "hrywna (Ukraina)",
@@ -66,52 +66,52 @@
         {
             "currency": "jen (Japonia)",
             "code": "JPY",
-            "mid": 0.025632
+            "mid": 0.025602
         },
         {
             "currency": "korona czeska",
             "code": "CZK",
-            "mid": 0.1808
+            "mid": 0.1814
         },
         {
             "currency": "korona duńska",
             "code": "DKK",
-            "mid": 0.5924
+            "mid": 0.5928
         },
         {
             "currency": "korona islandzka",
             "code": "ISK",
-            "mid": 0.032471
+            "mid": 0.032585
         },
         {
             "currency": "korona norweska",
             "code": "NOK",
-            "mid": 0.4153
+            "mid": 0.4172
         },
         {
             "currency": "korona szwedzka",
             "code": "SEK",
-            "mid": 0.3934
+            "mid": 0.3942
         },
         {
             "currency": "lej rumuński",
             "code": "RON",
-            "mid": 0.828
+            "mid": 0.8284
         },
         {
             "currency": "lira turecka",
             "code": "TRY",
-            "mid": 0.0805
+            "mid": 0.0803
         },
         {
             "currency": "nowy izraelski szekel",
             "code": "ILS",
-            "mid": 1.244
+            "mid": 1.2422
         },
         {
             "currency": "peso chilijskie",
             "code": "CLP",
-            "mid": 0.004084
+            "mid": 0.004119
         },
         {
             "currency": "peso filipińskie",
@@ -121,47 +121,47 @@
         {
             "currency": "peso meksykańskie",
             "code": "MXN",
-            "mid": 0.2064
+            "mid": 0.2069
         },
         {
             "currency": "rand (Republika Południowej Afryki)",
             "code": "ZAR",
-            "mid": 0.2337
+            "mid": 0.2325
         },
         {
             "currency": "real (Brazylia)",
             "code": "BRL",
-            "mid": 0.7294
+            "mid": 0.733
         },
         {
             "currency": "ringgit (Malezja)",
             "code": "MYR",
-            "mid": 0.9892
+            "mid": 0.9904
         },
         {
             "currency": "rupia indonezyjska",
             "code": "IDR",
-            "mid": 0.00022523
+            "mid": 0.00022439
         },
         {
             "currency": "rupia indyjska",
             "code": "INR",
-            "mid": 0.044839
+            "mid": 0.044572
         },
         {
             "currency": "won południowokoreański",
             "code": "KRW",
-            "mid": 0.003106
+            "mid": 0.003089
         },
         {
             "currency": "yuan renminbi (Chiny)",
             "code": "CNY",
-            "mid": 0.6177
+            "mid": 0.6168
         },
         {
             "currency": "SDR (MFW)",
             "code": "XDR",
-            "mid": 5.4998
+            "mid": 5.5002
         }
     ]
 }
